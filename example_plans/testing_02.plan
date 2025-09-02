@@ -1,0 +1,16 @@
+
+# "write" and "writeln" of strings or numbers
+writeln "abcd"
+write 123
+writeln 45.6
+
+# "times" used
+
+writeln "["
+times 4 writeln "- this is a 'times' loop!"
+writeln "]"
+
+times 5 write "="
+writeln ""
+
+writeln "exit!"
